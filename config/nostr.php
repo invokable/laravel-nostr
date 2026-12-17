@@ -19,8 +19,6 @@ return [
     'relays' => [
         // 'wss://relay.nostr.band',
 
-        'wss://x.kojira.io',
-
         'wss://relay.damus.io',
         'wss://nos.lol',
         'wss://nostr.oxtr.dev',
@@ -32,6 +30,7 @@ return [
         'wss://nostr.einundzwanzig.space',
 
         'wss://yabu.me',
+        'wss://x.kojira.io',
         // 'wss://relay.barine.co',
         'wss://nostr-relay.h3z.jp',
         'wss://nostr.fediverse.jp',
