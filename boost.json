@@ -6,14 +6,9 @@
     "guidelines": true,
     "mcp": true,
     "nightwatch": false,
-    "packages": [
-        "revolution/laravel-boost-copilot-cli"
-    ],
     "sail": false,
     "skills": [
         "infer-conventions",
-        "deploying-to-cloud",
-        "laravel-best-practices",
-        "testing-best-practices"
+        "deploying-to-cloud"
     ]
 }

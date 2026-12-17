@@ -11,7 +11,7 @@
         "php": "^8.3",
         "ext-gmp": "*",
         "illuminate/support": "^12.0||^13.0",
-        "guzzlehttp/guzzle": "^7.8",
+        "guzzlehttp/guzzle": "^7.8||^8.0",
         "swentel/nostr-php": "^1.9.2",
         "valtzu/guzzle-websocket-middleware": "^1.0.0"
     },
@@ -50,7 +50,8 @@
     "scripts": {
         "post-autoload-dump": [
             "@clear",
-            "@prepare"
+            "@prepare",
+            "@boost"
         ],
         "clear": "@php vendor/bin/testbench package:purge-skeleton --ansi",
         "prepare": "@php vendor/bin/testbench package:discover --ansi",
