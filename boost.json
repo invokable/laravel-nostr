@@ -2,13 +2,12 @@
     "agents": [
         "copilot-cli"
     ],
-    "cloud": true,
+    "cloud": false,
     "guidelines": true,
     "mcp": true,
     "nightwatch": false,
     "sail": false,
     "skills": [
-        "infer-conventions",
-        "deploying-to-cloud"
+        "infer-conventions"
     ]
 }
