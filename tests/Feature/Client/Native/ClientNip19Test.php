@@ -31,7 +31,7 @@ class ClientNip19Test extends TestCase
 
     public function test_decode_note()
     {
-        $response = Nostr::native()->nip19()->decode('note1g0lxye59xnj7mhkc0mjnx9uuay6n0fls0fz6ecyjm6y32xv0dn2qgzxdxu');
+        $response = Nostr::native()->nip19()->decode('note1g0lxye59xnj7mhkc0mjnx9uuay6n0fls0fz6ecyjm6y32xv0dn2q0a2sdz');
 
         $this->assertInstanceOf(Response::class, $response);
         $this->assertTrue($response->successful());
@@ -43,6 +43,7 @@ class ClientNip19Test extends TestCase
         $this->assertArrayHasKey('data', $json);
         $this->assertEquals('note', $json['type']);
         $this->assertIsString($json['data']); // Should be event_id hex string
+        $this->assertSame('43fe62668534e5edded87ee533179ce93537a7f07a45ace092de8915198f6cd4', $json['data']);
     }
 
     public function test_note()
