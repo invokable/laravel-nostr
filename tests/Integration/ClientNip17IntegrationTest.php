@@ -134,7 +134,7 @@ class ClientNip17IntegrationTest extends TestCase
     {
         // Try to establish a simple WebSocket connection
         try {
-            $response = Http::timeout(5)->ws('wss://relay.nostr.band', function ($ws) {
+            $response = Http::timeout(5)->ws('wss://nos.lol', function ($ws) {
                 return ['status' => 'connected'];
             });
 
